@@ -96,14 +96,6 @@ Bugs fixed:
 Left alone: cloaking costs no energy. The C has code to charge 500 units a
 stardate, but it never runs, and the manual doesn't mention a cost.
 
-## Tests
-
-`cargo test` includes nine whole games in `tests/games`. Each was played on the
-C version with the fixes above applied, and the Rust has to match it line for
-line.
-
-The source files match the C ones (`battle.c` is `battle.rs`) and mostly keep
-its names, so the two can be read side by side.
 
 ## Credits and license
 
@@ -111,6 +103,8 @@ By David Matuszek and Paul Reynolds, with modifications by Don Smith.
 Resurrected in C by Tom Almy, with cloaking and fixes by Erik Olofsen. BBS door
 version from SynchronetBBS.org. CAPTURE comes from BSD Trek; its notice is in
 `src/battle.rs`.
+
+Rust/EchoBBS conversion by Steve "Fratm" Johnson.  
 
 The door version was released under the GPL version 3 (see `LICENSE`), so this
 is too. The original authors' notice, in `assets/sst.doc`, also asks that their
