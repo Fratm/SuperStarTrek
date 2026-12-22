@@ -672,6 +672,35 @@ impl Game {
         let here = (self.quadx, self.quady);
         sayln!(self, "***{} {RED}destroyed{WHT}.", thing_at(who, toward_x, toward_y));
         self.quad[(x, y)] = tile::EMPTY;
+        // A supernova has already counted everyone here. Ramming one of them on
+        // the way out mustn't count it twice, or the war can't be won.
+        if !self.supernova_here() {
+            self.count_kill(who, here);
+        }
+        if who == tile::THOLIAN {
+            self.ithere = false;
+        }
+        if self.d.remkl == 0 {
+            return;
+        }
+        self.d.remtime = self.d.remres / (self.d.remkl + 4 * self.d.remcom) as f64;
+        if who == tile::THOLIAN {
+            return;
+        }
+        // Close up the list
+        let Some(k) = self.enemy_at(x, y) else { return };
+        for j in k..self.nenhere {
+            self.kx[j] = self.kx[j + 1];
+            self.ky[j] = self.ky[j + 1];
+            self.kpower[j] = self.kpower[j + 1];
+            self.kdist[j] = self.kdist[j + 1];
+            self.kavgd[j] = self.kdist[j];
+        }
+        self.nenhere -= 1;
+    }
+
+    /// Take an enemy off the galaxy's books and add it to ours.
+    fn count_kill(&mut self, who: u8, here: (i32, i32)) {
         match who {
             tile::ROMULAN => {
                 self.d.newstuf[here] -= 10;
@@ -679,7 +708,7 @@ impl Game {
                 self.d.nromkl += 1;
                 self.d.nromrem -= 1;
             }
-            tile::THOLIAN => self.ithere = false,
+            tile::THOLIAN => {}
             _ => {
                 self.d.galaxy[here] -= 100;
                 self.klhere -= 1;
@@ -704,23 +733,6 @@ impl Game {
             }
             _ => {}
         }
-        if self.d.remkl == 0 {
-            return;
-        }
-        self.d.remtime = self.d.remres / (self.d.remkl + 4 * self.d.remcom) as f64;
-        if who == tile::THOLIAN {
-            return;
-        }
-        // Close up the list
-        let Some(k) = self.enemy_at(x, y) else { return };
-        for j in k..self.nenhere {
-            self.kx[j] = self.kx[j + 1];
-            self.ky[j] = self.ky[j + 1];
-            self.kpower[j] = self.kpower[j + 1];
-            self.kdist[j] = self.kdist[j + 1];
-            self.kavgd[j] = self.kdist[j];
-        }
-        self.nenhere -= 1;
     }
 
     /// Strike a commander off the list. False if there wasn't one there.

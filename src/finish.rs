@@ -102,6 +102,7 @@ impl Game {
     /// The game is over. Say why, and give the score.
     pub fn finish(&mut self, how: End) {
         self.alldone = true;
+        self.unscored = true;
         self.store.clear_auto(); // no coming back from this
         self.io.skip(3);
         sayln!(self, "It is stardate {:.1} .\n", self.d.date);
@@ -376,6 +377,10 @@ impl Game {
 
     /// The SCORE command, and the reckoning at the end.
     pub fn score(&mut self, in_game: bool) {
+        if !in_game && std::mem::take(&mut self.unscored) {
+            // Before the first pause, in case they hang up on it
+            self.record_score(self.total_score(false));
+        }
         if !in_game && !self.iscloaked {
             self.io.more();
         }

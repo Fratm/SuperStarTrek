@@ -659,6 +659,8 @@ impl Game {
             sayln!(self, "You are traveling backwards in time {back:.2} stardates.");
             self.d = self.snapshot.clone();
             self.d.snap = false;
+            // The brig may be the Enterprise's, but we could be on the Faerie Queene
+            self.d.brigfree = self.d.brigfree.min(self.brigcapacity);
             let now = self.d.date;
             if self.d.remcom > 0 {
                 self.future[event::TBEAM] = now + self.expran(self.intime / self.d.remcom as f64);

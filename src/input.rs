@@ -29,13 +29,6 @@ impl Game {
         self.input.pos = 0;
     }
 
-    /// Like `chew`, but the next `scan` sees the end of a line rather than
-    /// waiting for a new one.
-    pub fn chew2(&mut self) {
-        self.chew();
-        self.input.pos = 1;
-    }
-
     /// Next word or number, waiting for the caller to type a line if there
     /// isn't one.
     pub fn scan(&mut self) -> Token {

@@ -13,7 +13,7 @@ impl Game {
         loop {
             say!(
                 self,
-                "Would you like a {BLD}regular{OFF}, {BLD}tournament{OFF}, or {BLD}frozen{OFF} game? (or {BLD}quit{OFF}): "
+                "Would you like a {BLD}regular{OFF}, {BLD}tournament{OFF}, or {BLD}frozen{OFF} game? (or {BLD}scores{OFF} or {BLD}quit{OFF}): "
             );
             self.scan();
             if self.input.word.is_empty() {
@@ -41,6 +41,12 @@ impl Game {
                 }
                 self.report(true);
                 return true;
+            }
+            if self.isit("scores") {
+                self.chew();
+                self.io.skip(1);
+                self.leaderboard(0);
+                continue;
             }
             if self.isit("quit") {
                 farewell(&mut self.io);

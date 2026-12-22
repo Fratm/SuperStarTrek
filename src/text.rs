@@ -101,7 +101,8 @@ impl Game {
     }
 
     pub fn stars(&mut self) {
-        slowly!(self, "******************************************************");
+        let n = if self.io.narrow() { self.io.width() } else { 54 };
+        slowly!(self, "{}", "*".repeat(n));
         self.io.skip(1);
     }
 

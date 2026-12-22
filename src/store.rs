@@ -2,6 +2,7 @@
 //! caller has their own folder, so nobody can open or overwrite anyone
 //! else's games.
 
+use crate::scores::Entry;
 use std::io::{self, Write};
 use std::path::{Path, PathBuf};
 use std::time::{SystemTime, UNIX_EPOCH};
@@ -10,6 +11,7 @@ use std::time::{SystemTime, UNIX_EPOCH};
 const MAX_FROZEN: usize = 20;
 const AUTOSAVE: &str = "in-progress.auto";
 const FROZEN: &str = "trk";
+const SCORES: &str = "scores.jsonl";
 
 #[derive(Default)]
 pub struct Store {
@@ -102,6 +104,23 @@ impl Store {
         Ok(file)
     }
 
+    /// Add a finished game to the leaderboard.
+    pub fn add_score(&self, entry: &Entry) -> io::Result<()> {
+        if self.data.as_os_str().is_empty() {
+            return Ok(()); // a game with nowhere to save, as in the tests
+        }
+        std::fs::create_dir_all(&self.data)?;
+        let line = serde_json::to_string(entry)? + "\n";
+        // One write to a file opened for appending, so nodes can't mix lines
+        std::fs::OpenOptions::new().create(true).append(true).open(self.data.join(SCORES))?.write_all(line.as_bytes())
+    }
+
+    /// Every finished game, oldest first.
+    pub fn scores(&self) -> Vec<Entry> {
+        let text = std::fs::read(self.data.join(SCORES)).unwrap_or_default();
+        String::from_utf8_lossy(&text).lines().filter_map(|l| serde_json::from_str(l).ok()).collect()
+    }
+
     /// EchoBBS throws away a door's stderr, so problems go in a file.
     pub fn log(&self, msg: &str) {
         log_to(&self.data, &format!("{}: {msg}", self.handle));
@@ -111,7 +130,7 @@ impl Store {
 pub fn log_to(data: &Path, msg: &str) {
     let _ = std::fs::create_dir_all(data);
     if let Ok(mut f) = std::fs::OpenOptions::new().create(true).append(true).open(data.join("superstartrek.log")) {
-        let _ = writeln!(f, "{} UTC {msg}", today());
+        let _ = writeln!(f, "{} {msg}", today());
     }
 }
 
@@ -133,26 +152,9 @@ fn seconds() -> u64 {
     SystemTime::now().duration_since(UNIX_EPOCH).map_or(0, |d| d.as_secs())
 }
 
-/// "Dec 22 2026, 18:15:00"
+/// Local time, as "Dec 22 2026, 18:15:00".
 pub fn today() -> String {
-    date_text(seconds())
-}
-
-fn date_text(secs: u64) -> String {
-    let (days, t) = ((secs / 86400) as i64, secs % 86400);
-    // Days to year, month, day, counting years from March so that leap days
-    // fall at the end
-    let z = days + 719468;
-    let era = z / 146097;
-    let doe = z % 146097;
-    let yoe = (doe - doe / 1460 + doe / 36524 - doe / 146096) / 365;
-    let doy = doe - (365 * yoe + yoe / 4 - yoe / 100);
-    let mp = (5 * doy + 2) / 153;
-    let day = doy - (153 * mp + 2) / 5 + 1;
-    let month = if mp < 10 { mp + 3 } else { mp - 9 };
-    let year = yoe + era * 400 + (month <= 2) as i64;
-    let names = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
-    format!("{} {day} {year}, {:02}:{:02}:{:02}", names[month as usize - 1], t / 3600, t / 60 % 60, t % 60)
+    chrono::Local::now().format("%b %-d %Y, %H:%M:%S").to_string()
 }
 
 #[cfg(test)]
@@ -165,11 +167,5 @@ mod tests {
         assert_eq!(tidy("Game1.TRK"), "game1");
         let s = Store::new("/d".into(), "../Bob\x1b[2J");
         assert_eq!(s.folder(), PathBuf::from("/d/saves/%2e%2e%2fbob%5b2j"));
-    }
-
-    #[test]
-    fn dates() {
-        assert_eq!(date_text(0), "Jan 1 1970, 00:00:00");
-        assert_eq!(date_text(1_709_210_096), "Feb 29 2024, 12:34:56");
     }
 }

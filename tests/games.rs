@@ -7,11 +7,14 @@
 use std::io::Write;
 use std::process::{Command, Stdio};
 
-/// The game itself: from the first question to the last score.
+/// The game itself, up to the last score.
 fn body(text: &str) -> Vec<&str> {
-    let from = text.find("Would you like a").expect("the game never started");
+    // The first question and what follows the last score are this version's own
+    let first = text.find("Would you like a").expect("the game never started");
+    let from = first + text[first..].find("): ").expect("the first question") + 3;
     let text = &text[from..];
-    let to = text.find("Do you want your score recorded?").unwrap_or(text.len());
+    let ends = ["Do you want your score recorded?", "\x1b[35mSTARFLEET LEADERBOARD", "Do you want to play again?"];
+    let to = ends.iter().filter_map(|e| text.find(e)).min().unwrap_or(text.len());
     text[..to].lines().map(str::trim_end).collect()
 }
 

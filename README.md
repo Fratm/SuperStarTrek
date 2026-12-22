@@ -51,10 +51,25 @@ minutes), and `--data DIR` to keep the data somewhere else.
 
     saves/<caller>/in-progress.auto   the game they're in the middle of
     saves/<caller>/<name>.trk         games they froze (up to 20 each)
+    scores.jsonl                      the leaderboard, one finished game per line
     plaques/                          citations for winning at Expert or Emeritus
     superstartrek.log                 anything that went wrong
 
 EchoBBS throws away a door's stderr, so look in the log if it won't start.
+
+### The leaderboard
+
+The top 10 captains, by each caller's best score. It comes up after every
+finished game, and callers can type `scores` at the opening question.
+
+- Any finished game with a score above zero counts, won or lost. Quitting
+  doesn't.
+- Frozen games don't count, just as they don't earn plaques. Resuming after a
+  dropped call is fine.
+- Tournament games go on separate standings, one for each number, because a
+  galaxy you've seen before is easier.
+
+To start over, delete `scores.jsonl`. To remove one score, delete its line.
 
 ## Differences from the C version
 
@@ -64,6 +79,8 @@ Changed for the BBS:
   name and wrote there, so a caller could overwrite any file the BBS user could.
 - Frozen games are kept per caller. They all went in one folder, so callers
   could open and overwrite each other's.
+- There's a leaderboard. Tournament scores go on it instead of being frozen to a
+  file.
 - Narrow screens put the status report under the scan, and text wraps.
 - Paging follows the caller's screen height.
 
@@ -80,6 +97,8 @@ Bugs fixed:
   farthest base when picking a target, and got muddled about which bases had
   Commanders.
 - A supernova in your own quadrant was often reported as somewhere else.
+- Ramming an enemy while escaping a supernova counted it twice, which could make
+  the game unwinnable.
 - Manual phasers were charged twice when the shield control jammed.
 - Self-destruct skipped some enemies.
 - A disarmed Klingon could never be captured.

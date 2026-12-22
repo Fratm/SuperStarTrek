@@ -412,6 +412,12 @@ pub struct Game {
     pub alldone: bool,
     /// Earned a plaque.
     pub citation: bool,
+    /// The game just ended and hasn't been scored.
+    #[serde(skip)]
+    pub unscored: bool,
+    /// What it scored, until they've been shown the leaderboard.
+    #[serde(skip)]
+    pub final_score: Option<i32>,
     /// x across and y up, instead of rows and columns.
     pub coordfixed: bool,
 
@@ -527,6 +533,8 @@ impl Game {
             gamewon: false,
             alldone: false,
             citation: false,
+            unscored: false,
+            final_score: None,
             coordfixed,
             input: Default::default(),
         }

@@ -1,6 +1,6 @@
 [package]
 name = "super-star-trek"
-version = "1.2.0"
+version = "1.3.0"
 edition = "2021"
 rust-version = "1.74"
 description = "Super Star Trek as an EchoBBS door: a Rust port of the classic C game"
@@ -12,6 +12,7 @@ name = "superstartrek"
 path = "src/main.rs"
 
 [dependencies]
+chrono = { version = "0.4", default-features = false, features = ["clock"] }
 serde = { version = "1", features = ["derive"] }
 serde_json = { version = "1", features = ["float_roundtrip"] }
 

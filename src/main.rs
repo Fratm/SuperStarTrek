@@ -15,6 +15,7 @@ mod moving;
 mod planets;
 mod reports;
 mod rng;
+mod scores;
 mod setup;
 mod state;
 mod store;

@@ -470,13 +470,7 @@ pub fn play(io: crate::term::Term, store: crate::store::Store, coordfixed: bool)
         g.stars();
         g.io.skip(1);
         g.plaque();
-        if g.tourn != 0 && !was_over {
-            say!(g, "Do you want your score recorded?");
-            if g.ja() {
-                g.chew2();
-                g.freeze();
-            }
-        }
+        g.how_you_did();
         say!(g, "Do you want to play again?");
         if !g.ja() {
             farewell(&mut g.io);
