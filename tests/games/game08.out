@@ -1,0 +1,152 @@
+
+
+[1m[35m-SUPER- STAR TREK[37m[0m
+
+Latest update-21 Sept 78
+BBS Door Version [32m1.1.0[37m - Get it at [33mhttps://SynchronetBBS.org[37m
+
+Would you like a [1mregular[0m, [1mtournament[0m, or [1mfrozen[0m game? (or [1mquit[0m): Please type in a secret password (9 characters maximum)-
+
+
+It is stardate 2200. The Federation is being attacked by
+a deadly Klingon invasion force. As captain of the United
+Starship U.S.S. Enterprise, it is your mission to seek out
+and destroy this invasion force of 2 battle cruisers.
+You have an initial allotment of 7 stardates to complete
+your mission.  As you proceed you may be given more time.
+
+You will have 2 supporting starbases.
+Starbase locations-   5 - 8   5 - 7
+
+[32mThe Enterprise is currently in[37m Quadrant 5 - 2  Sector 8 - 10
+
+[1mGood Luck![0m
+
+
+[32mCOMMAND[37m> 
+[33mEnsign Chekov[37m- "Course laid in, Captain."
+
+Entering Quadrant 5 - 3
+
+[32mCOMMAND[37m> 
+
+[32mCOMMAND[37m> 
+[31mHelmsman Sulu[37m-  "Entering standard orbit, Sir."
+[31mSulu[37m-  "Entered orbit at altitude [32m2516.00[37m kilometers."
+
+[32mCOMMAND[37m> 
+[34mSpock[37m-  "Sensor scan for Quadrant 5 - 3-
+
+         Planet at Sector 9 - 9 is of class M.
+         Readings indicate dilithium crystals present."
+
+[32mCOMMAND[37m> 
+    1 2 3 4 5 6 7 8 9 10
+ 1  . . . . . . . . .    [1mStardate[0m      2200.4
+ 2  . . . . . . . . . .  [1mCondition[0m     [32mGREEN[37m
+ 3  . . . . . . . . . .  [1mPosition[0m      5 - 3, 10 - 10
+ 4  . . . . . . . * . .  [1mLife Support[0m  [32mACTIVE[37m
+ 5  . . . * . . . . . .  [1mWarp Factor[0m   5.0
+ 6  . . . . . . . . . .  [1mEnergy[0m        4870.94
+ 7  . . * . . . . . . .  [1mTorpedoes[0m     10
+ 8  . . . . . . . . . .  [1mShields[0m       [34mDOWN[37m, 100% 2500.0 units
+ 9  . . . . . . . . P .  [1mKlingons Left[0m 2
+10  . . . . . . . . . E  [1mTime Left[0m     6.56
+
+[32mCOMMAND[37m> 
+[31mScotty[37m-  "Transporter room ready, Sir."
+
+Kirk, and landing party prepare to beam down to planet surface.
+
+[33mKirk[37m-  "Energize."
+
+WWHOOOIIIIIRRRRREEEE.E.E.  .  .  .  .   .    .
+
+.    .   .  .  .  .  .E.E.EEEERRRRRIIIIIOOOHWW
+
+Transport complete.
+
+[32mCOMMAND[37m> 
+
+[IMPORTANT ANNOUNCEMENT ARRIVING -- HIT SPACE BAR TO CONTINUE]
+[2J[H
+[33m***[37mEnterprise caught in long range tractor beam--
+Scotty rushes to the transporter controls.
+His desperate attempt to rescue you . . .[32mSUCCEEDS[37m!
+Enterprise is pulled to Quadrant 3 - 4, Sector 1 - 7
+Shields raised.
+
+[32mCOMMAND[37m> Fat chance, captain
+***Commander retreats to Sector 5 - 4
+
+Enemy attack reduces shield strength to 84%   torpedoes left 10
+
+[32mCOMMAND[37m> 
+Track for torpedo number 1-   2.0 - 6.3   3.0 - 5.6   4.0 - 5.0   
+5.0 - 4.3   
+***Commander at Sector 5 - 4 buffeted into black hole.
+***Commander at Sector 6 - 4 [31mdestroyed[37m.
+
+Track for torpedo number 2-   2.0 - 6.2   3.0 - 5.4   4.0 - 4.5   
+5.0 - 3.7   6.0 - 2.9   
+
+***Black hole at Sector 6 - 3 swallows torpedo.
+
+Track for torpedo number 3-   2.0 - 6.3   3.0 - 5.5   4.0 - 4.8   
+5.0 - 4.0   6.0 - 3.3   
+
+***Black hole at Sector 6 - 3 swallows torpedo.
+
+[32mCOMMAND[37m> 
+[33mEnsign Chekov[37m- "Course laid in, Captain."
+
+Entering Quadrant 5 - 3
+
+[IMPORTANT ANNOUNCEMENT ARRIVING -- HIT SPACE BAR TO CONTINUE]
+[2J[H
+Message from Starfleet Command       Stardate 2201.1
+     Supernova in Quadrant 6 - 7; caution advised.
+
+[32mCOMMAND[37m> 
+[33mEnsign Chekov[37m- "Course laid in, Captain."
+
+Entering Quadrant 6 - 6
+
+[32mCOMMAND[37m> 
+[31mWeapons Officer Sulu[37m-  "High-speed shield control enabled, sir."
+
+Shields lowered.
+
+237.61 unit hit on Klingon at Sector 8 - 4
+***Klingon at Sector 8 - 4 [31mdestroyed[37m.
+
+
+
+It is stardate 2203.3 .
+
+The remaining [32m2[37m Romulans surrender to Starfleet Command.
+You have smashed the Klingon invasion fleet and saved
+the Federation.
+
+In fact, you have done so well that Starfleet Command
+promotes you one step in rank from "Novice" to "Fair".
+
+[34mLIVE LONG AND PROSPER.[37m
+
+[HIT SPACE BAR TO CONTINUE]                           
+
+Your score --
+[32m     2[37m Romulan ships captured             [32m    2[37m
+[32m     1[37m ordinary Klingon ship destroyed    [32m   10[37m
+[32m     1[37m Klingon Commander ship destroyed   [32m   50[37m
+[32m  0.61[37m Klingons per stardate              [32m  306[37m
+
+Bonus for winning Novice game             [32m  100[37m
+
+
+TOTAL SCORE                               [32m  468[37m
+
+
+******************************************************
+
+Do you want your score recorded?

@@ -1,0 +1,20 @@
+[package]
+name = "super-star-trek"
+version = "1.2.0"
+edition = "2021"
+rust-version = "1.74"
+description = "Super Star Trek as an EchoBBS door: a Rust port of the classic C game"
+license-file = "LICENSE"
+publish = false
+
+[[bin]]
+name = "superstartrek"
+path = "src/main.rs"
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["float_roundtrip"] }
+
+[profile.release]
+lto = true
+strip = true

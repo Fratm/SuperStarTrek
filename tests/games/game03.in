@@ -1,0 +1,252 @@
+tournament 23018304 short good
+pw
+move a 3 3 10 9
+pha a 3086
+move a 3 3
+orbit
+sensors
+shuttle
+planets
+transport
+y
+shuttle
+transport
+shuttle
+y
+shuttle
+shuttle
+transport
+transport
+shuttle
+shuttle
+move a 1 5 3 1
+
+pho 1 8 4
+pho 3 5 4
+pho 1 7 1
+move a 1 5 1 2
+
+pho 2 3 7
+move a 6 2
+dock
+shields up
+move a 6 4 7 6
+
+pho 3 5 4
+capture
+move a 4 7 1 5
+shields up
+srscan
+move a 7 5 3 3
+move a 8 6 8 3
+move a 4 7 6 3
+rest .1
+move a 4 7 9 9
+
+pho 2 10 4
+pho 1 10 4
+pha a 473
+warp 7
+sh t 400
+move a 4 7 8 8
+pha a 889
+move a 1 5 10 5
+move a 7 5 3 6
+move a 7 5 5 5
+move a 1 5 5 3
+move a 7 5 8 7
+move a 7 5 5 5
+move a 7 5 9 8
+computer 3 3 5 5
+n
+y
+n
+y
+y
+y
+y
+y
+y
+y
+y
+y
+y
+y
+y
+y
+y
+y
+n
+y
+y
+y
+y
+y
+n
+y
+y
+y
+n
+n
+y
+y
+n
+y
+y
+y
+n
+y
+y
+y
+y
+y
+y
+y
+y
+y
+n
+y
+y
+y
+y
+y
+n
+y
+y
+y
+y
+n
+y
+y
+y
+y
+y
+n
+n
+y
+y
+n
+y
+n
+n
+y
+n
+y
+n
+y
+y
+y
+y
+y
+y
+n
+y
+y
+y
+y
+y
+y
+y
+y
+y
+n
+y
+y
+y
+y
+y
+y
+y
+y
+y
+y
+n
+n
+y
+y
+y
+y
+n
+y
+y
+n
+y
+n
+n
+y
+n
+y
+y
+y
+y
+n
+y
+n
+y
+y
+y
+n
+n
+y
+y
+y
+y
+y
+y
+y
+y
+y
+n
+y
+n
+y
+n
+y
+y
+y
+y
+y
+y
+y
+y
+y
+n
+n
+y
+y
+y
+y
+y
+y
+y
+y
+y
+y
+y
+y
+n
+y
+y
+n
+n
+n
+y
+y
+y
+y
+y
+y
+y
+y
+y
+y
+y
+y
+y
+n
+y
+y
+n
+n
+n
+y

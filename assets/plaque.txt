@@ -1,0 +1,45 @@
+
+
+
+
+                                                                EEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEE
+                                      EEE                      E  : :                                         :  E
+                                    EE   EEE                   E  : :                   NCC-1701              :  E
+                    EEEEEEEEEEEEEEEE        EEEEEEEEEEEEEEE    E  : :                                         : E
+                     E                                     E    EEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEE
+                      EEEEEEEEE               EEEEEEEEEEEEE                 E  E
+                               EEEEEEE   EEEEE    E          E              E  E
+                                      EEE           E          E            E  E
+                                                       E         E          E  E
+                                                         EEEEEEEEEEEEE      E  E
+                                                      EEE :           EEEEEEE  EEEEEEEE
+                                                    :E    :                 EEEE       E
+                                                   .-E   -:-----                       E
+                                                    :E    :                            E
+                                                      EE  :                    EEEEEEEE
+                                                       EEEEEEEEEEEEEEEEEEEEEEE
+
+
+
+                                                       U. S. S. ENTERPRISE
+
+
+
+
+                                  For demonstrating outstanding ability as a starship captain
+
+                                                Starfleet Command bestows to you
+
+{NAME}
+
+                                                           the rank of
+
+                                                       "Commodore Emeritus"
+
+                                                          {LEVEL}
+
+                                                 This day of {DATE}
+
+                                                        Your score:  {SCORE}
+
+                                                    Klingons per stardate:  {RATE}

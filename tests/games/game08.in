@@ -1,0 +1,17 @@
+tournament 6744675 short novice
+pw
+move a 5 3 8 4
+move a 10 10
+orbit
+sensors
+srscan
+transport
+mine
+
+capture
+pho 3 5 4
+move a 5 3 1 7
+
+move a 6 6 3 7
+pha a 468
+

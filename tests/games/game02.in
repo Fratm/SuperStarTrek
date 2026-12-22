@@ -1,0 +1,91 @@
+tournament 10777832 short novice
+pw
+move a 1 6 10 6
+move a 3 9
+orbit
+sensors
+shuttle
+transport
+y
+mine
+transport
+y
+mine
+request en
+shuttle
+cloak on
+y
+shuttle
+cloak off
+mine
+transport
+n
+shuttle
+move a 5 2 9 7
+
+move a 7 8
+orbit
+move a 6 3 8 8
+
+pho 2 10 5
+pha a 306
+warp 6
+move a 5 3 9 4
+move a 4 3 6 3
+move a 5 3 6 6
+move a 4 4 3 1
+move a 5 3 7 5
+move a 5 3 9 6
+shields up
+request en
+shields up
+move a 5 3 7 8
+move a 5 3 5 10
+move a 5 3 5 3
+srscan
+request en
+move a 5 3 2 8
+move a 5 3 3 3
+move a 5 3 10 2
+
+move a 10 9
+dock
+move a 6 3
+orbit
+shields down
+sensors
+transport
+y
+transport
+transport
+n
+chart
+transport
+y
+shuttle
+shuttle
+mine
+mine
+transport
+shuttle
+move a 5 2 6 10
+move a 4 5
+move a 4 3 9 4
+move a 5 6
+orbit
+
+sensors
+transport
+shuttle
+shuttle
+transport
+transport
+cloak on
+n
+mine
+shuttle
+transport
+move a 8 3 10 5
+pho 1 7 1
+pha a 259
+

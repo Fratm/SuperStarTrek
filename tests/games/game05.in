@@ -1,0 +1,101 @@
+tournament 54430672 short emeritus
+pw
+move a 3 6 7 4
+deathray
+y
+pha a 2352
+y
+pha a 2352
+y
+pha m 263 228 307 291 317 286 413 409
+m m 2 2
+1 1
+m m 2 2
+1 1
+m m 2 2
+1 1
+computer 3 3 5 5
+status
+sh t 400
+m m 2 2
+1 1
+m m 2 2
+1 1
+m m 2 2
+1 1
+m m 2 2
+1 1
+m m 2 2
+1 1
+shields up
+m m 2 2
+1 1
+m m 2 2
+1 1
+m m 2 2
+1 1
+m m 2 2
+1 1
+warp 6
+m m 2 2
+1 1
+m m 2 2
+1 1
+m m 2 2
+1 1
+m m 1 -5
+1 1
+m m 2 2
+1 1
+m m 2 2
+1 1
+m m 2 2
+1 1
+m m 2 2
+1 1
+m m 2 2
+1 1
+m m 2 2
+1 1
+m m 0 -5
+1 1
+sh t 400
+m m 2 2
+1 1
+m m 2 2
+1 1
+m m 2 2
+1 1
+warp 6
+m m 2 2
+1 1
+m m 2 2
+1 1
+m m 2 2
+1 1
+m m 2 2
+1 1
+m m 2 2
+1 1
+m m 2 -3
+1 1
+m m 2 2
+1 1
+sh t 400
+m m 2 2
+1 1
+warp 8
+chart
+sh t -300
+m m 2 2
+1 1
+shields up
+warp 6
+m m 2 2
+1 1
+
+m m -2 0
+1 1
+deathray
+y
+

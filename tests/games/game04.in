@@ -1,0 +1,128 @@
+tournament 982035 short emeritus
+pw
+lrscan
+n
+orbit
+n
+move a 6 1 2 8
+request 5
+move a 8 4 2 6
+move a 4 8 5 1
+6 1
+n
+capture
+move a 3 7 9 5
+cloak on
+dock
+n
+impulse a 9 10
+n
+abandon
+xyzzy
+move a 6 1 7 4
+pha a
+pho 2 7 6
+orbit
+n
+move a 7 5 8 2
+capture
+n
+move a 4 5 9 5
+m m -3.0 -1.9
+n
+pho 2 7 6
+y
+impulse a 6 10
+y
+orbit
+orbit
+move a 8 8 1 8
+y
+sh t 1500
+y
+move a 4 3 6 4
+move a 5 7 6 2
+dock
+n
+move a 6 4 1 5
+capture
+n
+pha a 1244 no
+orbit
+capture
+n
+rest 0.2
+y
+move a 1 4 5 10
+y
+pha m 339 501 136 158 448 466
+pha a 559 no
+y
+impulse a 1 7
+request
+move a 1 2 3 8
+pha a 2294
+rest 0.2
+move a 5 6 5 4
+pha a 1343
+warp 8
+pho 3 4 2
+n
+pha
+dock
+probe armed a 4 1
+shields down
+impulse a 4 9
+impulse a 5 8
+y
+deathray
+rest 0.5
+pho 1 5 10
+y
+chart
+6
+warp 1
+n
+computer
+2
+5
+quit
+n
+capture
+n
+impulse a 3 5
+orbit
+pho 2 10 8
+dock
+orbit
+y
+a
+warp 7
+probe
+n
+pha a 1542 no
+n
+pha a 323
+rest 2
+mine
+dock
+n
+call
+move a 7 3 4 8
+n
+pho 1
+1 2
+1 7
+4 1
+move a 1 1 8 8
+pha m
+move a 1 5 5 4
+n
+warp 1
+impulse a 10 5
+sensors
+y
+lrscan
+y
+pho 2 4 4
+n

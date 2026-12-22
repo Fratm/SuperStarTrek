@@ -1,0 +1,166 @@
+tournament 256912 long novice
+pw
+a
+move a 7 6 9 6
+pho 3 2 10
+orbit
+pho 1 4 6
+y
+computer
+2
+no
+warp 0.5
+rest 0.5
+request time
+orbit
+cloak
+y
+rest 0.2
+dock
+y
+report
+pha a 637 no
+sh t 1500
+dock
+move a 3 5 1 5
+call
+srscan
+y
+sh t -300
+y
+call
+y
+orbit
+y
+a
+sh
+n
+pho 3 7 8
+pha a 525 no
+move a 6 7 9 9
+n
+pha m
+sh t 1500
+n
+dock
+pha
+n
+pho 2 1 6
+shields transfer 500
+pho 2 4 8
+n
+planets
+5 10
+n
+m
+pha m 246 514
+move a 3 8 5 1
+n
+m m 2.3 -0.8
+orbit
+move a 1 3 5 2
+n
+move a 4 5 1 1
+capture
+capture
+rest 0.5
+pha a 967 no
+capture
+n
+pha m 269 24
+move a 4 5 7 5
+pha a 184
+pho 3
+6 9
+9 10
+3 4
+y
+call
+m m -2.1 1.3
+y
+pha a 2153
+move a 4 3 6 8
+pha no a 300
+n
+dock
+n
+move a 8 6 2 2
+pha a 1689
+y
+move a 8 1 8 4
+move a 5 1 7 10
+pho 1 3 6
+move a 4 2 5 9
+score
+y
+pha m 33 226 165 94 154
+n
+srscan chart
+m m -2.6 1.3
+cloak
+mine
+rest 1
+orbit
+n
+impulse a 1 7
+n
+rest 2
+capture
+move a 1 6 10 4
+move a 4 4 2 9
+y
+srscan
+probe a 3 2 10 4
+y
+shields transfer 500
+pho 3
+9 10
+6 8
+9 8
+
+y
+pha a 1077
+warp 10
+m m 2.5 1.0
+pho 2 5 5
+probe
+mine
+move a 8 4 8 10
+a
+pho 1 5 6
+chart
+n
+pho 2 5 1
+probe armed a 8 3
+y
+dock
+n
+orbit
+mine
+call
+n
+probe
+n
+probe
+pha m 522 242 92 340 311
+shields up
+sensors
+y
+deathray
+cloak on
+transport
+shields up
+pha a
+pha m 459 57 535 177
+m
+y
+probe
+warp 11
+orbit
+shields transfer 500
+impulse a 9 5
+dock
+shields down
+pha a 208
+move a 5 2 10 2
+n

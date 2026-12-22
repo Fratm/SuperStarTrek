@@ -1,0 +1,951 @@
+
+
+[1m[35m-SUPER- STAR TREK[37m[0m
+
+Latest update-21 Sept 78
+BBS Door Version [32m1.1.0[37m - Get it at [33mhttps://SynchronetBBS.org[37m
+
+Would you like a [1mregular[0m, [1mtournament[0m, or [1mfrozen[0m game? (or [1mquit[0m): Please type in a secret password (9 characters maximum)-
+
+
+It is stardate 2900. The Federation is being attacked by
+a deadly Klingon invasion force. As captain of the United
+Starship U.S.S. Enterprise, it is your mission to seek out
+and destroy this invasion force of 18 battle cruisers.
+You have an initial allotment of 28 stardates to complete
+your mission.  As you proceed you may be given more time.
+
+You will have 3 supporting starbases.
+Starbase locations-   6 - 6   5 - 1   1 - 4
+
+[32mThe Enterprise is currently in[37m Quadrant 8 - 1  Sector 8 - 2
+
+[1mGood Luck![0m
+
+
+[32mCOMMAND[37m> [33mUNRECOGNIZED COMMAND[37m. [32mLEGAL COMMANDS ARE[37m:
+   SRSCAN    MOVE      PHASERS   CALL
+   STATUS    IMPULSE   PHOTONS   ABANDON
+   LRSCAN    WARP      SHIELDS   DESTRUCT
+   CHART     REST      DOCK      QUIT
+   DAMAGES   REPORT    SENSORS   ORBIT
+   TRANSPORT MINE      CRYSTALS  SHUTTLE
+   PLANETS   REQUEST   DEATHRAY  FREEZE
+   COMPUTER  EMEXIT    PROBE     COMMANDS
+   SCORE     CLOAK     CAPTURE   HELP     
+
+[32mCOMMAND[37m> 
+[33mEnsign Chekov[37m- "Course laid in, Captain."
+
+Entering Quadrant 7 - 6
+
+[32mCOMMAND[37m> 
+Track for torpedo number 1-   8.0 - 6.6   7.0 - 7.2   6.0 - 7.8   
+5.0 - 8.4   4.0 - 9.0   3.0 - 9.6   2.0 - 10.2   
+***Star at Sector 2 - 10 novas.
+***Star at Sector 2 - 9 [31mnovas[37m.
+
+Track for torpedo number 2-   8.0 - 6.6   7.0 - 7.1   6.0 - 7.7   
+5.0 - 8.2   4.0 - 8.8   3.0 - 9.4   2.0 - 9.9   1.0 - 10.5   
+Torpedo missed.
+
+Track for torpedo number 3-   8.0 - 6.5   7.0 - 7.1   6.0 - 7.6   
+5.0 - 8.1   4.0 - 8.7   3.0 - 9.2   2.0 - 9.7   1.0 - 10.3   
+Torpedo missed.
+
+510.33 unit hit on the Enterprise from Romulan at Sector 10 - 4
+[31m***CRITICAL HIT--[37mTransporter damaged.
+136.76 unit hit on the Enterprise from Klingon at Sector 4 - 8
+
+Energy left 3668.59    shields down, 100%   torpedoes left 7
+
+[34mMcCoy[37m-  "Sickbay to bridge.  We suffered [32m4[37m casualties
+   in that last attack."
+
+[32mCOMMAND[37m> 
+Enterprise not adjacent to planet.
+
+
+[32mCOMMAND[37m> 
+Torpedo track- 8.0 - 6.0   7.0 - 5.9   6.0 - 5.9   
+***Star at Sector 6 - 6 novas.
+***Star at Sector 5 - 6 [31mnovas[37m.
+
+[33m***TORPEDO INCOMING[37m From Romulan at Sector 10 - 4--
+9.4 - 5.0   8.9 - 6.0   
+
+Torpedo hits Enterprise.
+Enterprise displaced by blast to Sector 8 - 6
+656.85 unit hit on the Enterprise
+[31m***CRITICAL HIT--[37mLife Support and Impulse Engines damaged.
+138.43 unit hit on the Enterprise from Klingon at Sector 4 - 8
+
+Energy left 2873.31    shields down, 100%   torpedoes left 6
+
+[34mMcCoy[37m-  "Sickbay to bridge.  We suffered [32m2[37m casualties
+   in that last attack."
+
+[32mCOMMAND[37m> [33mUNRECOGNIZED COMMAND[37m. [32mLEGAL COMMANDS ARE[37m:
+   SRSCAN    MOVE      PHASERS   CALL
+   STATUS    IMPULSE   PHOTONS   ABANDON
+   LRSCAN    WARP      SHIELDS   DESTRUCT
+   CHART     REST      DOCK      QUIT
+   DAMAGES   REPORT    SENSORS   ORBIT
+   TRANSPORT MINE      CRYSTALS  SHUTTLE
+   PLANETS   REQUEST   DEATHRAY  FREEZE
+   COMPUTER  EMEXIT    PROBE     COMMANDS
+   SCORE     CLOAK     CAPTURE   HELP     
+
+[32mCOMMAND[37m> Destination quadrant and/or sector? 
+[33mBeg your pardon, Captain?[37m
+
+[32mCOMMAND[37m> [33mUNRECOGNIZED COMMAND[37m. [32mLEGAL COMMANDS ARE[37m:
+   SRSCAN    MOVE      PHASERS   CALL
+   STATUS    IMPULSE   PHOTONS   ABANDON
+   LRSCAN    WARP      SHIELDS   DESTRUCT
+   CHART     REST      DOCK      QUIT
+   DAMAGES   REPORT    SENSORS   ORBIT
+   TRANSPORT MINE      CRYSTALS  SHUTTLE
+   PLANETS   REQUEST   DEATHRAY  FREEZE
+   COMPUTER  EMEXIT    PROBE     COMMANDS
+   SCORE     CLOAK     CAPTURE   HELP     
+
+[32mCOMMAND[37m> [31mHelmsman Sulu[37m- "We can't go below warp 1, Captain."
+
+[32mCOMMAND[37m> Are you sure? 
+Please answer with "Y" or "N":Please answer with "Y" or "N":Please answer with "Y" or "N":25.31 stardates left.
+
+302.33 unit hit on the Enterprise from Romulan at Sector 10 - 4
+117.70 unit hit on the Enterprise from Klingon at Sector 4 - 8
+
+Energy left 2453.28    shields down, 100%   torpedoes left 6
+
+[34mMcCoy[37m-  "Sickbay to bridge.  We suffered [32m2[37m casualties
+   in that last attack."
+
+[32mCOMMAND[37m> Are you sure? 
+Please answer with "Y" or "N":25.11 stardates left.
+
+[33m***TORPEDO INCOMING[37m From Romulan at Sector 10 - 4--
+9.2 - 5.0   8.3 - 6.0   
+
+Torpedo hits Enterprise.
+Enterprise displaced by blast to Sector 7 - 7
+514.81 unit hit on the Enterprise
+[31m***CRITICAL HIT--[37mShields damaged.
+[33m***TORPEDO INCOMING[37m From Romulan at Sector 10 - 4--
+9.0 - 5.0   8.0 - 5.9   7.0 - 6.9   
+
+Torpedo hits Enterprise.
+Enterprise displaced by blast to Sector 6 - 8
+691.07 unit hit on the Enterprise
+[31m***CRITICAL HIT--[37mTransporter and Computer damaged.
+
+Energy left 1247.41    shields damaged, 100%   torpedoes left 6
+
+[34mMcCoy[37m-  "Sickbay to bridge.  We suffered [32m17[37m casualties
+   in that last attack."
+
+[32mCOMMAND[37m> 
+You are now playing a long novice game.
+This is tournament game [32m256912[37m.
+[32m0[37m of [32m18[37m Klingon ships have been destroyed.
+There are [32m3[37m bases.
+[32m25[37m casualties suffered so far.
+You have [32m4[37m deep space probes.
+
+
+[32mCOMMAND[37m> 
+[31mBattle computer damaged, manual fire only[37m.
+Energy available= 1247.40
+units to fire at Klingon at Sector 4 - 8-  
+[33mBeg your pardon, Captain?[37m
+
+[32mCOMMAND[37m> Enterprise not adjacent to base.
+
+[32mCOMMAND[37m> [33mComputer damaged; manual movement only[37m
+X and Y displacements- 
+[33mBeg your pardon, Captain?[37m
+
+[32mCOMMAND[37m> 
+    1 2 3 4 5 6 7 8 9 10
+ 1  . * . . . . . . . .  [1mStardate[0m      2902.9
+ 2  . . . .   . . . . .  [1mCondition[0m     [31mRED[37m
+ 3  . . . . . . . . . .  [1mPosition[0m      7 - 6, 6 - 8
+ 4  . . . . . . . K . .  [1mLife Support[0m  [31mDAMAGED[37m, reserves=3.30
+ 5  . . . . . . . . . .  [1mWarp Factor[0m   5.0
+ 6  . . . * . . . E . .  [1mEnergy[0m        1247.41
+ 7  . . . . . . . . . .  [1mTorpedoes[0m     6
+ 8  . . . . * . . . .    [1mShields[0m       [31mDAMAGED[37m, 100% 2500.0 units
+ 9  . . . . . . . . . .  [1mKlingons Left[0m 18
+10  . . . R . . . * . .  [1mTime Left[0m     25.11
+
+[32mCOMMAND[37m> [33mUNRECOGNIZED COMMAND[37m. [32mLEGAL COMMANDS ARE[37m:
+   SRSCAN    MOVE      PHASERS   CALL
+   STATUS    IMPULSE   PHOTONS   ABANDON
+   LRSCAN    WARP      SHIELDS   DESTRUCT
+   CHART     REST      DOCK      QUIT
+   DAMAGES   REPORT    SENSORS   ORBIT
+   TRANSPORT MINE      CRYSTALS  SHUTTLE
+   PLANETS   REQUEST   DEATHRAY  FREEZE
+   COMPUTER  EMEXIT    PROBE     COMMANDS
+   SCORE     CLOAK     CAPTURE   HELP     
+
+[32mCOMMAND[37m> Scotty- "Draining energy from shields."
+
+122.53 unit hit on the Enterprise from Klingon at Sector 4 - 8
+[33m***TORPEDO INCOMING[37m From Romulan at Sector 10 - 4--
+9.2 - 5.0   8.3 - 6.0   7.5 - 7.0   
+6.6 - 8.0   5.8 - 9.0   4.9 - 10.0   
+Torpedo missed.
+
+Energy left 1424.88    shields damaged, 88%   torpedoes left 6
+
+[32mCOMMAND[37m> [33mUNRECOGNIZED COMMAND[37m. [32mLEGAL COMMANDS ARE[37m:
+   SRSCAN    MOVE      PHASERS   CALL
+   STATUS    IMPULSE   PHOTONS   ABANDON
+   LRSCAN    WARP      SHIELDS   DESTRUCT
+   CHART     REST      DOCK      QUIT
+   DAMAGES   REPORT    SENSORS   ORBIT
+   TRANSPORT MINE      CRYSTALS  SHUTTLE
+   PLANETS   REQUEST   DEATHRAY  FREEZE
+   COMPUTER  EMEXIT    PROBE     COMMANDS
+   SCORE     CLOAK     CAPTURE   HELP     
+
+[32mCOMMAND[37m> Starbase in Quadrant 6 - 6 responds--Enterprise dematerializes.
+1st attempt to re-materialize Enterprise . . . . . [31mfails[37m.
+2nd attempt to re-materialize Enterprise . . . . . [32msucceeds[37m.
+Docked.
+
+[31mLt. Uhura[37m-  "Captain, we made it!"
+
+[32mCOMMAND[37m> [33mUNRECOGNIZED COMMAND[37m. [32mLEGAL COMMANDS ARE[37m:
+   SRSCAN    MOVE      PHASERS   CALL
+   STATUS    IMPULSE   PHOTONS   ABANDON
+   LRSCAN    WARP      SHIELDS   DESTRUCT
+   CHART     REST      DOCK      QUIT
+   DAMAGES   REPORT    SENSORS   ORBIT
+   TRANSPORT MINE      CRYSTALS  SHUTTLE
+   PLANETS   REQUEST   DEATHRAY  FREEZE
+   COMPUTER  EMEXIT    PROBE     COMMANDS
+   SCORE     CLOAK     CAPTURE   HELP     
+
+[32mCOMMAND[37m> 
+[31mHelmsman Sulu[37m-  "Entering standard orbit, Sir."
+[31mSulu[37m-  "Entered orbit at altitude [32m1596.00[37m kilometers."
+
+195.57 unit hit on the Enterprise from Klingon at Sector 2 - 9
+
+Energy left 4804.43    shields damaged, 100%   torpedoes left 10
+
+[32mCOMMAND[37m> [33mUNRECOGNIZED COMMAND[37m. [32mLEGAL COMMANDS ARE[37m:
+   SRSCAN    MOVE      PHASERS   CALL
+   STATUS    IMPULSE   PHOTONS   ABANDON
+   LRSCAN    WARP      SHIELDS   DESTRUCT
+   CHART     REST      DOCK      QUIT
+   DAMAGES   REPORT    SENSORS   ORBIT
+   TRANSPORT MINE      CRYSTALS  SHUTTLE
+   PLANETS   REQUEST   DEATHRAY  FREEZE
+   COMPUTER  EMEXIT    PROBE     COMMANDS
+   SCORE     CLOAK     CAPTURE   HELP     
+
+[32mCOMMAND[37m> [33mUNRECOGNIZED COMMAND[37m. [32mLEGAL COMMANDS ARE[37m:
+   SRSCAN    MOVE      PHASERS   CALL
+   STATUS    IMPULSE   PHOTONS   ABANDON
+   LRSCAN    WARP      SHIELDS   DESTRUCT
+   CHART     REST      DOCK      QUIT
+   DAMAGES   REPORT    SENSORS   ORBIT
+   TRANSPORT MINE      CRYSTALS  SHUTTLE
+   PLANETS   REQUEST   DEATHRAY  FREEZE
+   COMPUTER  EMEXIT    PROBE     COMMANDS
+   SCORE     CLOAK     CAPTURE   HELP     
+
+[32mCOMMAND[37m> Do you wish to change shield energy? Shields damaged and down.
+
+[32mCOMMAND[37m> 
+Track for torpedo number 1-   8.0 - 7.5   7.0 - 8.1   6.0 - 8.6   
+5.0 - 9.1   4.0 - 9.6   3.0 - 10.2   
+Torpedo missed.
+
+Track for torpedo number 2-   8.0 - 7.5   7.0 - 8.1   6.0 - 8.6   
+5.0 - 9.2   4.0 - 9.7   3.0 - 10.3   
+Torpedo missed.
+
+Track for torpedo number 3-   8.0 - 7.5   7.0 - 7.9   6.0 - 8.4   
+5.0 - 8.9   4.0 - 9.4   3.0 - 9.8   2.0 - 10.3   
+Torpedo missed.
+
+157.96 unit hit on the Enterprise from Klingon at Sector 2 - 9
+
+Energy left 4646.46    shields damaged, 100%   torpedoes left 7
+
+[32mCOMMAND[37m> 
+[31mBattle computer damaged, manual fire only[37m.
+Energy available= 4646.46
+units to fire at Klingon at Sector 2 - 9-  
+[33mBeg your pardon, Captain?[37m
+
+[32mCOMMAND[37m> [33mUNRECOGNIZED COMMAND[37m. [32mLEGAL COMMANDS ARE[37m:
+   SRSCAN    MOVE      PHASERS   CALL
+   STATUS    IMPULSE   PHOTONS   ABANDON
+   LRSCAN    WARP      SHIELDS   DESTRUCT
+   CHART     REST      DOCK      QUIT
+   DAMAGES   REPORT    SENSORS   ORBIT
+   TRANSPORT MINE      CRYSTALS  SHUTTLE
+   PLANETS   REQUEST   DEATHRAY  FREEZE
+   COMPUTER  EMEXIT    PROBE     COMMANDS
+   SCORE     CLOAK     CAPTURE   HELP     
+
+[32mCOMMAND[37m> 
+Energy available= 4646.46
+units to fire at Klingon at Sector 2 - 9-  
+[33mBeg your pardon, Captain?[37m
+
+[32mCOMMAND[37m> [33mUNRECOGNIZED COMMAND[37m. [32mLEGAL COMMANDS ARE[37m:
+   SRSCAN    MOVE      PHASERS   CALL
+   STATUS    IMPULSE   PHOTONS   ABANDON
+   LRSCAN    WARP      SHIELDS   DESTRUCT
+   CHART     REST      DOCK      QUIT
+   DAMAGES   REPORT    SENSORS   ORBIT
+   TRANSPORT MINE      CRYSTALS  SHUTTLE
+   PLANETS   REQUEST   DEATHRAY  FREEZE
+   COMPUTER  EMEXIT    PROBE     COMMANDS
+   SCORE     CLOAK     CAPTURE   HELP     
+
+[32mCOMMAND[37m> You must first leave standard orbit.
+
+[32mCOMMAND[37m> 
+[31mBattle computer damaged, manual fire only[37m.
+Energy available= 4646.46
+units to fire at Klingon at Sector 2 - 9-  units to fire at Klingon at Sector 2 - 9-  
+[33mBeg your pardon, Captain?[37m
+
+[32mCOMMAND[37m> Shield energy maximized.
+Excess energy requested returned to ship energy
+
+131.48 unit hit on the Enterprise from Klingon at Sector 2 - 9
+
+Energy left 4514.99    shields damaged, 100%   torpedoes left 7
+
+[32mCOMMAND[37m> 
+Track for torpedo number 1-   8.0 - 7.2   7.0 - 7.3   6.0 - 7.5   
+5.0 - 7.7   4.0 - 7.9   3.0 - 8.0   2.0 - 8.2   1.0 - 8.4   
+Torpedo missed.
+
+Track for torpedo number 2-   8.0 - 7.2   7.0 - 7.4   6.0 - 7.6   
+5.0 - 7.8   4.0 - 8.0   3.0 - 8.3   2.0 - 8.5   1.0 - 8.7   
+Torpedo missed.
+
+89.34 unit hit on the Enterprise from Klingon at Sector 2 - 9
+
+Energy left 4425.64    shields damaged, 100%   torpedoes left 5
+
+[32mCOMMAND[37m> [33mUNRECOGNIZED COMMAND[37m. [32mLEGAL COMMANDS ARE[37m:
+   SRSCAN    MOVE      PHASERS   CALL
+   STATUS    IMPULSE   PHOTONS   ABANDON
+   LRSCAN    WARP      SHIELDS   DESTRUCT
+   CHART     REST      DOCK      QUIT
+   DAMAGES   REPORT    SENSORS   ORBIT
+   TRANSPORT MINE      CRYSTALS  SHUTTLE
+   PLANETS   REQUEST   DEATHRAY  FREEZE
+   COMPUTER  EMEXIT    PROBE     COMMANDS
+   SCORE     CLOAK     CAPTURE   HELP     
+
+[32mCOMMAND[37m> 
+[34mSpock[37m-  "Planet report follows, Captain."
+
+No information available.
+
+[32mCOMMAND[37m> [33mUNRECOGNIZED COMMAND[37m. [32mLEGAL COMMANDS ARE[37m:
+   SRSCAN    MOVE      PHASERS   CALL
+   STATUS    IMPULSE   PHOTONS   ABANDON
+   LRSCAN    WARP      SHIELDS   DESTRUCT
+   CHART     REST      DOCK      QUIT
+   DAMAGES   REPORT    SENSORS   ORBIT
+   TRANSPORT MINE      CRYSTALS  SHUTTLE
+   PLANETS   REQUEST   DEATHRAY  FREEZE
+   COMPUTER  EMEXIT    PROBE     COMMANDS
+   SCORE     CLOAK     CAPTURE   HELP     
+
+[32mCOMMAND[37m> [33mUNRECOGNIZED COMMAND[37m. [32mLEGAL COMMANDS ARE[37m:
+   SRSCAN    MOVE      PHASERS   CALL
+   STATUS    IMPULSE   PHOTONS   ABANDON
+   LRSCAN    WARP      SHIELDS   DESTRUCT
+   CHART     REST      DOCK      QUIT
+   DAMAGES   REPORT    SENSORS   ORBIT
+   TRANSPORT MINE      CRYSTALS  SHUTTLE
+   PLANETS   REQUEST   DEATHRAY  FREEZE
+   COMPUTER  EMEXIT    PROBE     COMMANDS
+   SCORE     CLOAK     CAPTURE   HELP     
+
+[32mCOMMAND[37m> [33mComputer damaged; manual movement only[37m
+X and Y displacements- 
+[33mBeg your pardon, Captain?[37m
+
+[32mCOMMAND[37m> [33mComputer damaged; manual movement only[37m
+X and Y displacements- 
+[33mBeg your pardon, Captain?[37m
+
+[32mCOMMAND[37m> [33mComputer damaged; manual movement only[37m
+X and Y displacements- 
+[33mBeg your pardon, Captain?[37m
+
+[32mCOMMAND[37m> [33mComputer damaged; manual movement only[37m
+X and Y displacements- 
+[33mBeg your pardon, Captain?[37m
+
+[32mCOMMAND[37m> [33mComputer damaged; manual movement only[37m
+X and Y displacements- 
+[33mBeg your pardon, Captain?[37m
+
+[32mCOMMAND[37m> [31mScotty[37m- "Transporter damaged, sir."
+
+[32mCOMMAND[37m> Are you sure? 
+Please answer with "Y" or "N":Please answer with "Y" or "N":
+[32mCOMMAND[37m> 
+Energy available= 4425.64
+
+178.94 unit hit on Klingon at Sector 2 - 9
+***Klingon at Sector 2 - 9 [31mdestroyed[37m.
+
+[32mCOMMAND[37m> [33mComputer damaged; manual movement only[37m
+X and Y displacements- 
+[33mBeg your pardon, Captain?[37m
+
+[32mCOMMAND[37m> Target sector for torpedo number 1- Target sector for torpedo number 2- Target sector for torpedo number 3- 
+Track for torpedo number 1-   8.0 - 7.7   7.0 - 8.4   6.0 - 9.1   
+5.0 - 9.8   
+Torpedo missed.
+
+Track for torpedo number 2-   9.0 - 8.0   
+***Planet at Sector 9 - 8 [31mdestroyed[37m.
+
+Track for torpedo number 3-   8.0 - 6.6   7.0 - 6.1   6.0 - 5.7   
+5.0 - 5.2   4.0 - 4.8   3.0 - 4.4   2.0 - 3.9   
+***Star at Sector 2 - 4 novas.
+
+[32mCOMMAND[37m> [33mUNRECOGNIZED COMMAND[37m. [32mLEGAL COMMANDS ARE[37m:
+   SRSCAN    MOVE      PHASERS   CALL
+   STATUS    IMPULSE   PHOTONS   ABANDON
+   LRSCAN    WARP      SHIELDS   DESTRUCT
+   CHART     REST      DOCK      QUIT
+   DAMAGES   REPORT    SENSORS   ORBIT
+   TRANSPORT MINE      CRYSTALS  SHUTTLE
+   PLANETS   REQUEST   DEATHRAY  FREEZE
+   COMPUTER  EMEXIT    PROBE     COMMANDS
+   SCORE     CLOAK     CAPTURE   HELP     
+
+[32mCOMMAND[37m> Starbase in Quadrant 6 - 6 responds--Enterprise dematerializes.
+1st attempt to re-materialize Enterprise . . . . . [31mfails[37m.
+2nd attempt to re-materialize Enterprise . . . . . [31mfails[37m.
+3rd attempt to re-materialize Enterprise . . . . . [32msucceeds[37m.
+Docked.
+
+[31mLt. Uhura[37m-  "Captain, we made it!"
+
+[32mCOMMAND[37m> [33mComputer damaged; manual movement only[37m
+X and Y displacements- 
+[33mBeg your pardon, Captain?[37m
+
+[32mCOMMAND[37m> 
+Phasers can't be fired through base shields.
+
+[32mCOMMAND[37m> [33mComputer damaged; manual movement only[37m
+X and Y displacements- 
+[33mBeg your pardon, Captain?[37m
+
+[32mCOMMAND[37m> [33mUNRECOGNIZED COMMAND[37m. [32mLEGAL COMMANDS ARE[37m:
+   SRSCAN    MOVE      PHASERS   CALL
+   STATUS    IMPULSE   PHOTONS   ABANDON
+   LRSCAN    WARP      SHIELDS   DESTRUCT
+   CHART     REST      DOCK      QUIT
+   DAMAGES   REPORT    SENSORS   ORBIT
+   TRANSPORT MINE      CRYSTALS  SHUTTLE
+   PLANETS   REQUEST   DEATHRAY  FREEZE
+   COMPUTER  EMEXIT    PROBE     COMMANDS
+   SCORE     CLOAK     CAPTURE   HELP     
+
+[32mCOMMAND[37m> Already docked.
+
+[32mCOMMAND[37m> [33mUNRECOGNIZED COMMAND[37m. [32mLEGAL COMMANDS ARE[37m:
+   SRSCAN    MOVE      PHASERS   CALL
+   STATUS    IMPULSE   PHOTONS   ABANDON
+   LRSCAN    WARP      SHIELDS   DESTRUCT
+   CHART     REST      DOCK      QUIT
+   DAMAGES   REPORT    SENSORS   ORBIT
+   TRANSPORT MINE      CRYSTALS  SHUTTLE
+   PLANETS   REQUEST   DEATHRAY  FREEZE
+   COMPUTER  EMEXIT    PROBE     COMMANDS
+   SCORE     CLOAK     CAPTURE   HELP     
+
+[32mCOMMAND[37m> [33mComputer damaged; manual movement only[37m
+X and Y displacements- 
+[33mBeg your pardon, Captain?[37m
+
+[32mCOMMAND[37m> [33mUNRECOGNIZED COMMAND[37m. [32mLEGAL COMMANDS ARE[37m:
+   SRSCAN    MOVE      PHASERS   CALL
+   STATUS    IMPULSE   PHOTONS   ABANDON
+   LRSCAN    WARP      SHIELDS   DESTRUCT
+   CHART     REST      DOCK      QUIT
+   DAMAGES   REPORT    SENSORS   ORBIT
+   TRANSPORT MINE      CRYSTALS  SHUTTLE
+   PLANETS   REQUEST   DEATHRAY  FREEZE
+   COMPUTER  EMEXIT    PROBE     COMMANDS
+   SCORE     CLOAK     CAPTURE   HELP     
+
+[32mCOMMAND[37m> [33mComputer damaged; manual movement only[37m
+X and Y displacements- 
+[33mBeg your pardon, Captain?[37m
+
+[32mCOMMAND[37m> 
+Torpedo track- 9.0 - 8.5   8.0 - 8.1   7.0 - 7.6   
+6.0 - 7.2   5.0 - 6.7   4.0 - 6.3   3.0 - 5.8   2.0 - 5.4   
+1.0 - 4.9   
+Torpedo missed.
+
+[32mCOMMAND[37m> [33mComputer damaged; manual movement only[37m
+X and Y displacements- 
+[33mBeg your pardon, Captain?[37m
+
+[32mCOMMAND[37m> [33mUNRECOGNIZED COMMAND[37m. [32mLEGAL COMMANDS ARE[37m:
+   SRSCAN    MOVE      PHASERS   CALL
+   STATUS    IMPULSE   PHOTONS   ABANDON
+   LRSCAN    WARP      SHIELDS   DESTRUCT
+   CHART     REST      DOCK      QUIT
+   DAMAGES   REPORT    SENSORS   ORBIT
+   TRANSPORT MINE      CRYSTALS  SHUTTLE
+   PLANETS   REQUEST   DEATHRAY  FREEZE
+   COMPUTER  EMEXIT    PROBE     COMMANDS
+   SCORE     CLOAK     CAPTURE   HELP     
+
+[32mCOMMAND[37m> 
+Phasers can't be fired through base shields.
+
+[32mCOMMAND[37m> [33mUNRECOGNIZED COMMAND[37m. [32mLEGAL COMMANDS ARE[37m:
+   SRSCAN    MOVE      PHASERS   CALL
+   STATUS    IMPULSE   PHOTONS   ABANDON
+   LRSCAN    WARP      SHIELDS   DESTRUCT
+   CHART     REST      DOCK      QUIT
+   DAMAGES   REPORT    SENSORS   ORBIT
+   TRANSPORT MINE      CRYSTALS  SHUTTLE
+   PLANETS   REQUEST   DEATHRAY  FREEZE
+   COMPUTER  EMEXIT    PROBE     COMMANDS
+   SCORE     CLOAK     CAPTURE   HELP     
+
+[32mCOMMAND[37m> 
+    1 2 3 4 5 6 7 8 9 10
+ 1  . . . . . . . . . *  [1mStardate[0m      2902.9
+ 2  . . . . . . . . . .  [1mCondition[0m     DOCKED
+ 3  . * . . . . . . . .  [1mPosition[0m      6 - 6, 10 - 9
+ 4  . . . . . . . . . .  [1mLife Support[0m  [31mDAMAGED[37m, supported by starbase
+ 5  . . . . . . . . . .  [1mWarp Factor[0m   5.0
+ 6  . . . . . . . . . .  [1mEnergy[0m        5000.00
+ 7  * . . . . . . . . .  [1mTorpedoes[0m     10
+ 8  . . .   * . . . . .  [1mShields[0m       [31mDAMAGED[37m, 100% 2500.0 units
+ 9  . . .   . . . . . .  [1mKlingons Left[0m 17
+10  . . . .   . * B E .  [1mTime Left[0m     26.27
+
+      1    2    3    4    5    6    7    8
+    ----------------------------------------
+1 -  ...  ...  ...  .1.  ...  ...  ...  ...  -
+2 -  ...  ...  ...  ...  ...  ...  ...  ...  -
+3 -  ...  ...  ...  ...  ...  ...  ...  ...  -
+4 -  ...  ...  ...  ...  ...  ...  ...  ...  -
+5 -  .1.  ...  ...  ...  ...  ...  ...  ...  -
+6 -  ...  ...  ...  ...  ...   15  ...  ...  -
+7 -  ...  ...  ...  ...  ...  104  ...  ...  -
+8 -  ...  ...  ...  ...  ...  ...  ...  ...  -
+
+[32mCOMMAND[37m> [33mComputer damaged; manual movement only[37m
+X and Y displacements- 
+[33mBeg your pardon, Captain?[37m
+
+[32mCOMMAND[37m> 
+Mining party not on planet.
+
+[32mCOMMAND[37m> 25.27 stardates left.
+
+[32mCOMMAND[37m> 
+Enterprise not adjacent to planet.
+
+
+[32mCOMMAND[37m> [33mUNRECOGNIZED COMMAND[37m. [32mLEGAL COMMANDS ARE[37m:
+   SRSCAN    MOVE      PHASERS   CALL
+   STATUS    IMPULSE   PHOTONS   ABANDON
+   LRSCAN    WARP      SHIELDS   DESTRUCT
+   CHART     REST      DOCK      QUIT
+   DAMAGES   REPORT    SENSORS   ORBIT
+   TRANSPORT MINE      CRYSTALS  SHUTTLE
+   PLANETS   REQUEST   DEATHRAY  FREEZE
+   COMPUTER  EMEXIT    PROBE     COMMANDS
+   SCORE     CLOAK     CAPTURE   HELP     
+
+[32mCOMMAND[37m> 
+
+[IMPORTANT ANNOUNCEMENT ARRIVING -- HIT SPACE BAR TO CONTINUE]
+[2J[H
+Message from Starfleet Command       Stardate 2905.3
+     Supernova in Quadrant 8 - 3; caution advised.
+
+[32mCOMMAND[37m> 
+[32mCOMMAND[37m> 14.76 stardates left.
+
+[32mCOMMAND[37m> [31mUhura[37m- "Getting no response, sir."
+
+[32mCOMMAND[37m> 
+[33mEnsign Chekov[37m- "Course laid in, Captain."
+
+Entering Quadrant 1 - 6
+
+[32mCOMMAND[37m> 
+[33mEnsign Chekov[37m- "Course laid in, Captain."
+
+Entering Quadrant 4 - 4
+
+[32mCOMMAND[37m> [33mUNRECOGNIZED COMMAND[37m. [32mLEGAL COMMANDS ARE[37m:
+   SRSCAN    MOVE      PHASERS   CALL
+   STATUS    IMPULSE   PHOTONS   ABANDON
+   LRSCAN    WARP      SHIELDS   DESTRUCT
+   CHART     REST      DOCK      QUIT
+   DAMAGES   REPORT    SENSORS   ORBIT
+   TRANSPORT MINE      CRYSTALS  SHUTTLE
+   PLANETS   REQUEST   DEATHRAY  FREEZE
+   COMPUTER  EMEXIT    PROBE     COMMANDS
+   SCORE     CLOAK     CAPTURE   HELP     
+
+[32mCOMMAND[37m> 
+    1 2 3 4 5 6 7 8 9 10
+ 1  * . . . . . . . . .  [1mStardate[0m      2918.3
+ 2  . . . . . . . . E .  [1mCondition[0m     [32mGREEN[37m
+ 3  . . * * * . . . * .  [1mPosition[0m      4 - 4, 2 - 9
+ 4  . . . . . . . . . .  [1mLife Support[0m  [32mACTIVE[37m
+ 5  . . . . . . * . . .  [1mWarp Factor[0m   5.0
+ 6  . . . . . . .   . .  [1mEnergy[0m        4041.10
+ 7  . . . . . . . . . *  [1mTorpedoes[0m     10
+ 8  . . . . . . . * . .  [1mShields[0m       [34mDOWN[37m, 100% 2500.0 units
+ 9  . . . * . . . . . .  [1mKlingons Left[0m 16
+10  . . . . . .   . . .  [1mTime Left[0m     12.05
+
+[32mCOMMAND[37m> 
+[33mEnsign Chekov[37m-  "The deep space probe is launched, Captain."
+
+[32mCOMMAND[37m> [33mUNRECOGNIZED COMMAND[37m. [32mLEGAL COMMANDS ARE[37m:
+   SRSCAN    MOVE      PHASERS   CALL
+   STATUS    IMPULSE   PHOTONS   ABANDON
+   LRSCAN    WARP      SHIELDS   DESTRUCT
+   CHART     REST      DOCK      QUIT
+   DAMAGES   REPORT    SENSORS   ORBIT
+   TRANSPORT MINE      CRYSTALS  SHUTTLE
+   PLANETS   REQUEST   DEATHRAY  FREEZE
+   COMPUTER  EMEXIT    PROBE     COMMANDS
+   SCORE     CLOAK     CAPTURE   HELP     
+
+[32mCOMMAND[37m> Shield energy maximized.
+Excess energy requested returned to ship energy
+
+[32mCOMMAND[37m> Target sector for torpedo number 1- Target sector for torpedo number 2- Target sector for torpedo number 3- 
+Track for torpedo number 1-   3.0 - 9.1   
+***Star at Sector 3 - 9 novas.
+[33m***Starship buffeted by nova[37m.
+
+Force of nova displaces starship.
+
+Track for torpedo number 2-   2.0 - 8.8   3.0 - 8.6   4.0 - 8.4   
+5.0 - 8.2   6.0 - 8.0   
+
+***Black hole at Sector 6 - 8 swallows torpedo.
+
+Track for torpedo number 3-   2.0 - 8.8   3.0 - 8.6   4.0 - 8.5   
+5.0 - 8.3   6.0 - 8.1   
+
+***Black hole at Sector 6 - 8 swallows torpedo.
+
+[32mCOMMAND[37m> 
+[32mCOMMAND[37m> [33mUNRECOGNIZED COMMAND[37m. [32mLEGAL COMMANDS ARE[37m:
+   SRSCAN    MOVE      PHASERS   CALL
+   STATUS    IMPULSE   PHOTONS   ABANDON
+   LRSCAN    WARP      SHIELDS   DESTRUCT
+   CHART     REST      DOCK      QUIT
+   DAMAGES   REPORT    SENSORS   ORBIT
+   TRANSPORT MINE      CRYSTALS  SHUTTLE
+   PLANETS   REQUEST   DEATHRAY  FREEZE
+   COMPUTER  EMEXIT    PROBE     COMMANDS
+   SCORE     CLOAK     CAPTURE   HELP     
+
+[32mCOMMAND[37m> 
+Energy will be expended into space.
+1077.00 expended on empty space.
+
+[32mCOMMAND[37m> [31mEngineer Scott[37m- "Aye, Captain, we'll try it."
+
+[32mCOMMAND[37m> 
+[31mHelmsman Sulu[37m- "Aye, Sir."
+
+Engineering to bridge--
+We haven't the energy, but we could do it at warp [32m7[37m.
+
+[32mCOMMAND[37m> 
+Track for torpedo number 1-   2.0 - 8.0   3.0 - 7.1   4.0 - 6.1   
+5.0 - 5.2   6.0 - 4.2   7.0 - 3.2   8.0 - 2.3   9.0 - 1.3   
+Torpedo missed.
+
+Track for torpedo number 2-   2.0 - 8.0   3.0 - 7.1   4.0 - 6.1   
+5.0 - 5.1   6.0 - 4.2   7.0 - 3.2   8.0 - 2.2   9.0 - 1.3   
+Torpedo missed.
+
+[32mCOMMAND[37m> 
+[31mUhura[37m- "The previous probe is still reporting data, Sir."
+
+[32mCOMMAND[37m> 
+Mining party not on planet.
+
+[32mCOMMAND[37m> 
+[33mEnsign Chekov[37m- "Course laid in, Captain."
+
+Engineering to bridge--
+We haven't the energy, but we could do it at warp [32m5[37m.
+
+[32mCOMMAND[37m> [33mUNRECOGNIZED COMMAND[37m. [32mLEGAL COMMANDS ARE[37m:
+   SRSCAN    MOVE      PHASERS   CALL
+   STATUS    IMPULSE   PHOTONS   ABANDON
+   LRSCAN    WARP      SHIELDS   DESTRUCT
+   CHART     REST      DOCK      QUIT
+   DAMAGES   REPORT    SENSORS   ORBIT
+   TRANSPORT MINE      CRYSTALS  SHUTTLE
+   PLANETS   REQUEST   DEATHRAY  FREEZE
+   COMPUTER  EMEXIT    PROBE     COMMANDS
+   SCORE     CLOAK     CAPTURE   HELP     
+
+[32mCOMMAND[37m> 
+Torpedo track- 2.0 - 8.2   3.0 - 7.5   4.0 - 6.7   
+5.0 - 6.0   6.0 - 5.2   7.0 - 4.4   8.0 - 3.7   9.0 - 2.9   
+10.0 - 2.2   
+Torpedo missed.
+
+[32mCOMMAND[37m> 
+[35mSTAR CHART FOR THE KNOWN GALAXY[37m
+
+      1    2    3    4    5    6    7    8
+    ----------------------------------------
+  -
+1 -  ...  ...  ...  .1.  ...  ...  ...  ...  -
+2 -  ...  ...  ...  ...  ...  ...  ...  ...  -
+3 -  ...  ...  ...  ...  ...  ...  ...  ...  -
+4 -  ...  ...  ...    8  ...  ...  ...  ...  -
+5 -  .1.  ...  ...  ...  ...  ...  ...  ...  -
+6 -  ...  ...  ...  ...  ...   15  ...  ...  -
+7 -  ...  ...  ...  ...  ...  104  ...  ...  -
+8 -  ...  ... 1000  ...  ...  ...  ...  ...  -
+
+Enterprise is currently in Quadrant 4 - 4
+
+[32mCOMMAND[37m> [33mUNRECOGNIZED COMMAND[37m. [32mLEGAL COMMANDS ARE[37m:
+   SRSCAN    MOVE      PHASERS   CALL
+   STATUS    IMPULSE   PHOTONS   ABANDON
+   LRSCAN    WARP      SHIELDS   DESTRUCT
+   CHART     REST      DOCK      QUIT
+   DAMAGES   REPORT    SENSORS   ORBIT
+   TRANSPORT MINE      CRYSTALS  SHUTTLE
+   PLANETS   REQUEST   DEATHRAY  FREEZE
+   COMPUTER  EMEXIT    PROBE     COMMANDS
+   SCORE     CLOAK     CAPTURE   HELP     
+
+[32mCOMMAND[37m> 
+Track for torpedo number 1-   1.5 - 8.0   1.9 - 7.0   2.4 - 6.0   
+2.9 - 5.0   
+***Star at Sector 3 - 5 novas.
+***Star at Sector 3 - 4 [31mnovas[37m.
+***Star at Sector 3 - 3 [31mnovas[37m.
+
+Track for torpedo number 2-   1.6 - 8.0   2.1 - 7.0   2.7 - 6.0   
+3.2 - 5.0   3.8 - 4.0   4.4 - 3.0   4.9 - 2.0   5.5 - 1.0   
+Torpedo missed.
+
+[32mCOMMAND[37m> 
+[31mUhura[37m- "The previous probe is still reporting data, Sir."
+
+[32mCOMMAND[37m> [33mUNRECOGNIZED COMMAND[37m. [32mLEGAL COMMANDS ARE[37m:
+   SRSCAN    MOVE      PHASERS   CALL
+   STATUS    IMPULSE   PHOTONS   ABANDON
+   LRSCAN    WARP      SHIELDS   DESTRUCT
+   CHART     REST      DOCK      QUIT
+   DAMAGES   REPORT    SENSORS   ORBIT
+   TRANSPORT MINE      CRYSTALS  SHUTTLE
+   PLANETS   REQUEST   DEATHRAY  FREEZE
+   COMPUTER  EMEXIT    PROBE     COMMANDS
+   SCORE     CLOAK     CAPTURE   HELP     
+
+[32mCOMMAND[37m> Enterprise not adjacent to base.
+
+[32mCOMMAND[37m> [33mUNRECOGNIZED COMMAND[37m. [32mLEGAL COMMANDS ARE[37m:
+   SRSCAN    MOVE      PHASERS   CALL
+   STATUS    IMPULSE   PHOTONS   ABANDON
+   LRSCAN    WARP      SHIELDS   DESTRUCT
+   CHART     REST      DOCK      QUIT
+   DAMAGES   REPORT    SENSORS   ORBIT
+   TRANSPORT MINE      CRYSTALS  SHUTTLE
+   PLANETS   REQUEST   DEATHRAY  FREEZE
+   COMPUTER  EMEXIT    PROBE     COMMANDS
+   SCORE     CLOAK     CAPTURE   HELP     
+
+[32mCOMMAND[37m> 
+Enterprise not adjacent to planet.
+
+
+[32mCOMMAND[37m> 
+Mining party not on planet.
+
+[32mCOMMAND[37m> Starbase in Quadrant 6 - 6 responds--Enterprise dematerializes.
+1st attempt to re-materialize Enterprise . . . . . [32msucceeds[37m.
+Docked.
+
+[31mLt. Uhura[37m-  "Captain, we made it!"
+
+[32mCOMMAND[37m> [33mUNRECOGNIZED COMMAND[37m. [32mLEGAL COMMANDS ARE[37m:
+   SRSCAN    MOVE      PHASERS   CALL
+   STATUS    IMPULSE   PHOTONS   ABANDON
+   LRSCAN    WARP      SHIELDS   DESTRUCT
+   CHART     REST      DOCK      QUIT
+   DAMAGES   REPORT    SENSORS   ORBIT
+   TRANSPORT MINE      CRYSTALS  SHUTTLE
+   PLANETS   REQUEST   DEATHRAY  FREEZE
+   COMPUTER  EMEXIT    PROBE     COMMANDS
+   SCORE     CLOAK     CAPTURE   HELP     
+
+[32mCOMMAND[37m> 
+[31mUhura[37m- "The previous probe is still reporting data, Sir."
+
+[32mCOMMAND[37m> [33mUNRECOGNIZED COMMAND[37m. [32mLEGAL COMMANDS ARE[37m:
+   SRSCAN    MOVE      PHASERS   CALL
+   STATUS    IMPULSE   PHOTONS   ABANDON
+   LRSCAN    WARP      SHIELDS   DESTRUCT
+   CHART     REST      DOCK      QUIT
+   DAMAGES   REPORT    SENSORS   ORBIT
+   TRANSPORT MINE      CRYSTALS  SHUTTLE
+   PLANETS   REQUEST   DEATHRAY  FREEZE
+   COMPUTER  EMEXIT    PROBE     COMMANDS
+   SCORE     CLOAK     CAPTURE   HELP     
+
+[32mCOMMAND[37m> 
+[31mUhura[37m- "The previous probe is still reporting data, Sir."
+
+[32mCOMMAND[37m> 
+Phasers can't be fired through base shields.
+
+[32mCOMMAND[37m> Shields raised.
+
+[32mCOMMAND[37m> 
+No planet in this quadrant.
+
+[32mCOMMAND[37m> [33mUNRECOGNIZED COMMAND[37m. [32mLEGAL COMMANDS ARE[37m:
+   SRSCAN    MOVE      PHASERS   CALL
+   STATUS    IMPULSE   PHOTONS   ABANDON
+   LRSCAN    WARP      SHIELDS   DESTRUCT
+   CHART     REST      DOCK      QUIT
+   DAMAGES   REPORT    SENSORS   ORBIT
+   TRANSPORT MINE      CRYSTALS  SHUTTLE
+   PLANETS   REQUEST   DEATHRAY  FREEZE
+   COMPUTER  EMEXIT    PROBE     COMMANDS
+   SCORE     CLOAK     CAPTURE   HELP     
+
+[32mCOMMAND[37m> 
+[31mSulu[37m-  "But Sir, there are no enemies in this quadrant."
+
+[32mCOMMAND[37m> You cannot cloak while docked.
+
+[32mCOMMAND[37m> 
+Enterprise not in standard orbit.
+
+[32mCOMMAND[37m> Shields already up.
+
+[32mCOMMAND[37m> 
+Phasers can't be fired through base shields.
+
+[32mCOMMAND[37m> 
+Phasers can't be fired through base shields.
+
+[32mCOMMAND[37m> Manual or automatic- 
+[33mBeg your pardon, Captain?[37m
+
+[32mCOMMAND[37m> 
+[31mUhura[37m- "The previous probe is still reporting data, Sir."
+
+[32mCOMMAND[37m> [31mHelmsman Sulu[37m- "Our top speed is warp 10, Captain."
+
+[32mCOMMAND[37m> 
+Enterprise not adjacent to planet.
+
+
+[32mCOMMAND[37m> Shield energy maximized.
+Excess energy requested returned to ship energy
+
+[32mCOMMAND[37m> 
+
+[IMPORTANT ANNOUNCEMENT ARRIVING -- HIT SPACE BAR TO CONTINUE]
+[2J[H
+[31mLt. Uhura[37m-  "The deep space probe is now in Quadrant 4 - 3."
+
+[31mLt. Uhura[37m-  "The deep space probe is now in Quadrant 3 - 2."
+
+[31mLt. Uhura[37m-  "The deep space probe is now in Quadrant 3 - 1."
+
+[31mLt. Uhura[37m-  "The deep space probe has left the galaxy."
+
+[33m***[37mEnterprise caught in long range tractor beam--
+Enterprise is pulled to Quadrant 6 - 4, Sector 2 - 1
+
+[32mCOMMAND[37m> [33mUNRECOGNIZED COMMAND[37m. [32mLEGAL COMMANDS ARE[37m:
+   SRSCAN    MOVE      PHASERS   CALL
+   STATUS    IMPULSE   PHOTONS   ABANDON
+   LRSCAN    WARP      SHIELDS   DESTRUCT
+   CHART     REST      DOCK      QUIT
+   DAMAGES   REPORT    SENSORS   ORBIT
+   TRANSPORT MINE      CRYSTALS  SHUTTLE
+   PLANETS   REQUEST   DEATHRAY  FREEZE
+   COMPUTER  EMEXIT    PROBE     COMMANDS
+   SCORE     CLOAK     CAPTURE   HELP     
+
+[32mCOMMAND[37m> Shields lowered.
+***Commander advances to Sector 5 - 9
+
+123.16 unit hit on the Enterprise from Klingon at Sector 1 - 2
+108.18 unit hit on the Enterprise from Commander at Sector 5 - 9
+
+Energy left 4728.66    shields down, 92%   torpedoes left 10
+
+[32mCOMMAND[37m> 
+
+127.90 unit hit on Klingon at Sector 1 - 2
+***Klingon at Sector 1 - 2 [31mdestroyed[37m.
+23.09 unit hit on Commander at Sector 5 - 9
+8.25 expended on empty space.
+***Commander advances to Sector 5 - 8
+
+178.38 unit hit on the Enterprise from Commander at Sector 5 - 8
+
+Energy left 4342.27    shields down, 92%   torpedoes left 10
+
+[32mCOMMAND[37m> 
+[33mEnsign Chekov[37m- "Course laid in, Captain."
+
+139.61 unit hit on the Enterprise from Commander at Sector 5 - 8
+
+Energy left 4202.66    shields down, 92%   torpedoes left 10
+
+Entering Quadrant 5 - 2
+[34m***TIME WARP ENTERED.[37m
+You are traveling backwards in time 1.88 stardates.
+Spock has reconstructed a correct star chart from memory
+
+[32mCOMMAND[37m> [33mUNRECOGNIZED COMMAND[37m. [32mLEGAL COMMANDS ARE[37m:
+   SRSCAN    MOVE      PHASERS   CALL
+   STATUS    IMPULSE   PHOTONS   ABANDON
+   LRSCAN    WARP      SHIELDS   DESTRUCT
+   CHART     REST      DOCK      QUIT
+   DAMAGES   REPORT    SENSORS   ORBIT
+   TRANSPORT MINE      CRYSTALS  SHUTTLE
+   PLANETS   REQUEST   DEATHRAY  FREEZE
+   COMPUTER  EMEXIT    PROBE     COMMANDS
+   SCORE     CLOAK     CAPTURE   HELP     
+
+[32mCOMMAND[37m> 
